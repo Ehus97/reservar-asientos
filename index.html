@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro Evento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="page1">
+    <h1>Registro al Evento</h1>
+    <form id="registroForm">
+      <input type="text" name="nombre" placeholder="Nombre" required>
+      <input type="email" name="correo" placeholder="Correo" required>
+      <input type="tel" name="telefono" placeholder="Teléfono" required>
+      <button type="submit">Continuar</button>
+    </form>
+  </div>
+
+  <div class="container hidden" id="page2">
+    <h1>Selecciona tu asiento</h1>
+    <div id="seating"></div>
+    <button id="confirmSeat">Confirmar asiento</button>
+  </div>
+
+  <div class="container hidden" id="page3">
+    <h1>Pago</h1>
+    <p>Tu asiento fue reservado. Procede con el pago:</p>
+    <a id="payBtn" href="#">Pagar con PayPal</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
